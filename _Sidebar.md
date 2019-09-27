@@ -1,0 +1,35 @@
+**[Important](https://github.com/TheAmadeus25/Oscilloscope32/wiki)**
+
+**Wichtig**
+***
+### **Get Started (English)**
+- **Installation (Windows)**
+  - **Arduino IDE**
+  - **Setting**
+  - **Board Manager**
+  - **Prepare ESP32**
+  - **Library Manager**
+- **Hardware**
+  - **Resistor**
+- **Connection**
+  - **All**
+- **Upload**
+  - **Calibration**
+  - **ESP8266**
+- **Troubleshooting**
+***
+### **Los legen (Deutsch)**
+- **Installation (Windows)**
+  - **Arduino IDE**
+  - **Einstellung**
+  - **Boardverwalter**
+  - **Vorbereitung ESP32**
+  - **Bibliothekverwaltung**
+- **Hardware**
+  - **ESP32**
+  - **Widerstand**
+- **Schaltung**
+  - **Alles**
+- **Hochladen**
+  - **ESP32**
+- **Fehlerbehebung**
