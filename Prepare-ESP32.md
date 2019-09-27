@@ -4,7 +4,7 @@ After that, let's adjust our board in Arduino IDE.
 | Setting       | Select                       | Note                                                   |
 | :------------ | :--------------------------- | :----------------------------------------------------- |
 | Board         | ESP32 Dev Module             | Use your board. Not sure if it works on other, too     |
-| Upload Speed  | 921600                       | 921600 unstable while upload. 115200 takes minutes     |
+| Upload Speed  | 921600                       | 921600 may unstable while upload. 115200 takes minutes |
 | CPU Frequency | 240MHz (WiFi/BT)             | Lower Clock heavily decrease speed                     |
 | Flash Size    | 4M (32Mb)                    | 4MB = for Flash                                        |
 | Flash Mode    | QIO                          | Doesn't matter                                         |
