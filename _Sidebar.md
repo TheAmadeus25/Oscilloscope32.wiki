@@ -14,7 +14,7 @@
 - **Connection**
   - **All**
 - **Upload**
-  - **ESP32**
+  - **[ESP32](https://github.com/TheAmadeus25/Oscilloscope32/wiki/Upload-to-ESP32)**
 - **Troubleshooting**
 ***
 ### **Los legen (Deutsch)**
