@@ -14,8 +14,7 @@
 - **Connection**
   - **All**
 - **Upload**
-  - **Calibration**
-  - **ESP8266**
+  - **ESP32**
 - **Troubleshooting**
 ***
 ### **Los legen (Deutsch)**
