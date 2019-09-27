@@ -8,7 +8,7 @@
   - **[Setting](https://github.com/TheAmadeus25/Oscilloscope32/wiki/Setting)**
   - **[Board Manager](https://github.com/TheAmadeus25/Oscilloscope32/wiki/Board-Manager)**
   - **[Prepare ESP32](https://github.com/TheAmadeus25/Oscilloscope32/wiki/Prepare-ESP32)**
-  - **Library Manager**
+  - **[Library Manager](https://github.com/TheAmadeus25/Oscilloscope32/wiki/Library-Manager)**
 - **Hardware**
   - **Resistor**
 - **Connection**
