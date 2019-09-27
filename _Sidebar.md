@@ -6,7 +6,7 @@
 - **Installation (Windows)**
   - **[Arduino IDE](https://github.com/TheAmadeus25/Oscilloscope32/wiki/Installation-Windows-(English))**
   - **[Setting](https://github.com/TheAmadeus25/Oscilloscope32/wiki/Setting)**
-  - **Board Manager**
+  - **[Board Manager](https://github.com/TheAmadeus25/Oscilloscope32/wiki/Board-Manager)**
   - **Prepare ESP32**
   - **Library Manager**
 - **Hardware**
