@@ -1,6 +1,6 @@
 **[Important](https://github.com/TheAmadeus25/Oscilloscope32/wiki)**
 
-**Wichtig**
+**[Wichtig](https://github.com/TheAmadeus25/Oscilloscope32/wiki/Home-(Deutsch))**
 ***
 ### **Get Started (English)**
 - **Installation (Windows)**
